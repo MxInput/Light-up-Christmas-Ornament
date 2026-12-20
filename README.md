@@ -4,7 +4,21 @@
 This is a LED chaser made for Day 6 of Advent YSWS in KiCad that can be hung as used as a light-up Christmas ornament. It's in the shape of some kind of creature because I thought something with hooves would be cool, it was annoying to wire but it was a good learning experience. For the silkscreen I wanted to make it look like again a creature with hooves and on the back I put stars on its hide because I thought it looked cool.
 
 ## Bill of Materials (BOM)
-﻿-add soon
+
+| Reference  | Type |  Value/Part  | Amount | Total Cost | Source |
+|-------|-----|-------|-----|-----|-----|
+| R2 | Resistor | 470Ω | 1 | $0.27 | DigiKey |
+| U1   | 555 Timer  | NE555P | 1 | $0.59 | DigiKey |
+| C1   | Capacitor | 0.01uF | 1 | $0.62 | DigiKey |
+| C2   | Capacitor | 1uF | 1 | $0.15 | DigiKey |
+| D1-D10 | LEDs  | 3.0mm | 10 | $0.28 | DigiKey |
+| J1   | 1x2 Pin Header | 2.54mm Vertical | 1 | $0.12 | DigiKey |
+| R1   | Resistor  | 1kΩ | 1 | $0.10 | DigiKey |
+| RV1   | Potentiometer  | 50kΩ | 1 | $2.85 | DigiKey |
+| U2   | IC to control LEDs | CD4017BE | 1 | $1.39 | DigiKey |
+
+
+﻿Total Price: $11.60 (for 5 boards when ordering from JLCPCB without assembly)
 
 ## Schematic
 <img width="623" height="442" alt="schematic" src="https://github.com/user-attachments/assets/7653870b-bb64-45e4-82b4-cb8846b6a2a6" />
